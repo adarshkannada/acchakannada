@@ -1,0 +1,28 @@
+---
+layout: post
+title: "ಅಂಬರ"
+date: 2026-11-04
+author: Adarsha
+categories: Poem
+tags:	AcchaKannada Kannada Life Karnataka romance Poem love hope dream relax happy
+description: ಸೋನೆ ಮಳೆಯೆಂದು ನೋಡಲು ಹೋದೆ, ಮುಗಲೇ ಗುಡುಗಿದ ಅಬ್ಬರ.
+cover: "assets/abbara-acchakkanda.jpg"
+
+---
+
+<p align ="center"> ಮಿಂಚೆಂದು ಮುಟ್ಟಲು ಹೋದೆ, <br>
+ಸಿಡಿಲೇ ಉಗುಳಿತು ಅಂಬರ. <br>
+ಸೋನೆ ಮಳೆಯೆಂದು ನೋಡಲು ಹೋದೆ, <br>
+ಮುಗಲೇ ಗುಡುಗಿದ ಅಬ್ಬರ. </p>
+
+<p align ="center"> ಹೂ ದನಿಯಲಿ ಬೆರತ ಬಿರುಸು ಮಾತು, <br>
+ಹಗುರವಲ್ಲ ಮನದುಂಬುವ ಧಾತು. <br>
+ಬೆಳಕಂತೆ ಇದು ಕಣ್ಣಿಗೂ ಚುರುಕು, <br>
+ನವಿರೇಳಿಸೊ ಈ ಹುರುಪು ಆಗಾಗ ಬೇಕು. </p>
+
+<p align ="center"> ಎದೆಯಲ್ಲಿ ಮೂಡಿತು ಸವಿಯಾದ ಕಂಪನ, <br>
+ಮಿಂಚಿನಿಂದಲ್ಲ ಸಿಡಿಲ ಮರಿಯ ಅಬ್ಬರ, <br>
+ಕೊರೆಯುವ ಬಯಲಲ್ಲ, ಇದು ಬೆಚ್ಚಗಿನ ಆಗರ, <br>
+ಸಂಜೆಗೆ ಕೆಂಪಾಗಿ ಮನದಣಿಸೊ ಅಂಬರ. </p>
+
+<p align ="center"> - ಆದರ್ಶ </p>
